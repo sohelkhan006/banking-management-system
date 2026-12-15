@@ -47,20 +47,6 @@ The SQL script stores a SHA-256 password hash for this demo account. This is for
 - `transactions.jsp`: displays transaction records
 - `database/banking_db.sql`: tables, keys and relationships
 
-## GitHub upload
-Create a public repository named `banking-management-system`, then run these commands from the project root:
-
-```bash
-git init
-git add .
-git commit -m "Build JSP JDBC Banking Management System"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/banking-management-system.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME`. Do not commit real database passwords. Before publishing, replace the placeholder in `db.jsp` with a local-only configuration strategy or document how each user sets their own credentials.
-
 ## Interview explanation
 This project follows a simple flow: the admin submits a JSP form, JSP reads the request parameters, JDBC PreparedStatement runs SQL against MySQL, and the JSP displays the result. A session keeps the admin logged in. During a deposit or withdrawal, the application starts a database transaction, locks the account row, updates its balance, inserts the transaction record, and commits both changes. If an operation fails, it rolls back.
 
