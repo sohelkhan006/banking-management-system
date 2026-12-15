@@ -1,4 +1,4 @@
-# Banking Management System (Fresher Level)
+# Banking Management System 
 
 A simple academic banking simulation using JSP, JDBC, MySQL, Maven and Apache Tomcat. It follows the supplied project synopsis: JSP pages handle requests and JDBC connects to MySQL. It does not use Servlets, Spring, Hibernate or Spring Boot.
 
